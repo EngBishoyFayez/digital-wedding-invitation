@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>دعوة فرح يوسف ومريم</title>
+<meta name="claude:search" content="قالب دعوة فرح إلكترونية بالعربي يفتح بظرف، فيه أسماء العروسين وعد تنازلي حي وتفاصيل القاعة ورابط الخريطة وإضافة للتقويم وتأكيد الحضور على واتساب. تصميم وردي وبرقوقي غامق ولمسات ذهبي مع رسومات ورد. Digital wedding invitation template, e-invite, RSVP page.">
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f3d9d4,#2a1420);--ink:light-dark(#3d1f2b,#f7e6e2);--card:light-dark(#fffaf8,#3a1d2c);--gold:#c9a14a;--plum:#3d1f2b;--mut:light-dark(#7a5160,#d4b3bd);--line:light-dark(#ecd0c8,#55303f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{min-height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Tajawal,Tahoma,sans-serif;overflow-x:clip}
+button,input,select{font:inherit;font-size:16px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.ruq{font-family:"Aref Ruqaa",serif}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#env{position:fixed;inset:0;z-index:30;display:grid;place-items:center;background:var(--plum);transition:opacity .8s,visibility .8s;padding:16px}
+#env.gone{opacity:0;visibility:hidden}
+.envbox{width:min(92vw,440px);text-align:center;color:#f7e6e2}
+.envbox svg{width:100%;height:auto;display:block;cursor:pointer}
+.envbox p{margin:18px 0 0;opacity:.85}
+#open{margin-top:14px;min-height:50px;padding:0 30px;border-radius:999px;border:1.5px solid var(--gold);background:transparent;color:#f3d9d4;cursor:pointer;font-weight:700}
+</style>
+<div id="env">
+ <div class="envbox">
+  <svg viewBox="0 0 400 280" id="envSvg" aria-label="ظرف الدعوة">
+   <rect x="10" y="40" width="380" height="230" rx="14" fill="#f3d9d4"/>
+   <path d="M10 270L200 140 390 270z" fill="#ecc9c2"/>
+   <path d="M10 54L200 180 390 54V40H10z" fill="#e5bdb5"/>
+   <circle cx="200" cy="170" r="34" fill="#9c2f4a"/><circle cx="200" cy="170" r="26" fill="none" stroke="#c9a14a" stroke-width="2"/>
+   <text x="200" y="182" text-anchor="middle" font-family="Aref Ruqaa,serif" font-size="30" fill="#f7e6e2">ي م</text>
+  </svg>
+  <p>عندك دعوة خاصة</p>
+  <button id="open">افتح الدعوة</button>
+ </div>
+</div>
+
+<style>
+main{max-width:560px;margin:auto;padding:24px 16px 40px}
+.card{background:var(--card);border-radius:28px;padding:0 clamp(18px,5vw,36px) 32px;text-align:center;position:relative;overflow:hidden;border:1px solid var(--line)}
+.flor{display:block;width:calc(100% + 2*clamp(18px,5vw,36px));margin-inline:calc(-1*clamp(18px,5vw,36px));height:auto}
+.pre{color:var(--mut);margin:6px 0 0}
+.names{font-size:clamp(48px,13vw,72px);line-height:1.15;margin:8px 0;color:var(--ink);font-weight:700}
+.names span{display:block;font-size:.45em;color:var(--gold)}
+.date{display:flex;justify-content:center;align-items:center;gap:14px;margin:18px 0;font-weight:700}
+.date .d{font-size:52px;line-height:1;color:var(--gold);padding:0 18px;border-inline:1.5px solid var(--gold)}
+.date small{display:block;font-weight:500;color:var(--mut)}
+.cd{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:22px 0}
+.cd div{background:var(--bg);border-radius:16px;padding:12px 4px}
+.cd b{display:block;font-size:28px;line-height:1.1}
+.cd span{font-size:13px;color:var(--mut)}
+.venue{border-top:1px dashed var(--line);border-bottom:1px dashed var(--line);padding:18px 0;margin:10px 0 18px}
+.venue h2{font-size:30px;margin:0;font-weight:400}
+.acts{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:12px}
+.acts a{min-height:46px;display:inline-flex;align-items:center;padding:0 18px;border-radius:999px;border:1.5px solid var(--gold);color:inherit;text-decoration:none;font-weight:700}
+.verse{color:var(--mut);font-size:15px;margin:0 0 6px}
+</style>
+<main>
+ <article class="card">
+  <svg class="flor" viewBox="0 0 500 150" aria-hidden="true">
+   <rect width="500" height="150" fill="#3d1f2b"/>
+   <path d="M0 150q125-70 250-20t250-20v40H0z" fill="var(--card)"/>
+   <g id="flowers"></g>
+  </svg>
+  <p class="pre">بكل الحب والفرح، يتشرف</p>
+  <h1 class="names ruq">يوسف<span>و</span>مريم</h1>
+  <p class="pre">بدعوتكم لحضور حفل زفافهما</p>
+  <div class="date"><div>الخميس<small>أبريل</small></div><div class="d">15</div><div>2027<small>الساعة 8 مساءً</small></div></div>
+  <div class="cd" id="cd" aria-live="polite"><div><b id="cD">–</b><span>يوم</span></div><div><b id="cH">–</b><span>ساعة</span></div><div><b id="cM">–</b><span>دقيقة</span></div><div><b id="cS">–</b><span>ثانية</span></div></div>
+  <div class="venue">
+   <h2 class="ruq">قاعة الياسمين</h2>
+   <p style="margin:4px 0 0">فندق النيل، كورنيش المعادي، القاهرة</p>
+   <div class="acts"><a id="map" target="_blank" rel="noopener" href="#">افتح الخريطة</a><a id="cal" target="_blank" rel="noopener" href="#">أضف للتقويم</a></div>
+  </div>
+  <p class="verse">وجودكم معانا بيكمّل فرحتنا</p>
+ </article>
+ <p style="text-align:center;font-size:13px;color:var(--mut)">قالب تجريبي بأسماء وبيانات توضيحية.</p>
+</main>
+
+<style>
+.rsvp{max-width:560px;margin:0 auto 48px;padding:0 16px}
+.rsvp form{background:var(--card);border-radius:28px;padding:26px clamp(18px,5vw,36px);border:1px solid var(--line)}
+.rsvp h2{text-align:center;font-size:34px;margin:0 0 10px;font-weight:400}
+.rsvp label{display:block;font-weight:700;margin-top:12px}
+.rsvp input{width:100%;min-height:50px;margin-top:6px;padding:8px 14px;border-radius:14px;border:1.5px solid var(--line);background:var(--bg);color:inherit}
+.yn{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px}
+.yn button{min-height:50px;border-radius:14px;border:1.5px solid var(--line);background:transparent;color:inherit;font-weight:700;cursor:pointer}
+.yn button[aria-pressed=true]{background:var(--plum);border-color:var(--plum);color:#f7e6e2}
+.step{display:flex;align-items:center;gap:10px;margin-top:6px}
+.step button{width:50px;height:50px;border-radius:14px;border:1.5px solid var(--line);background:transparent;color:inherit;font-size:22px;cursor:pointer}
+.step b{min-width:40px;text-align:center;font-size:22px}
+.go{width:100%;min-height:54px;margin-top:20px;border:0;border-radius:16px;background:var(--gold);color:#2a1420;font-weight:700;font-size:17px;cursor:pointer}
+.err{color:#b3264a;min-height:1.3em;margin:8px 0 0;text-align:center;font-weight:700}
+:root[data-theme=dark] .err{color:#ff9db3}
+#ok{display:none;text-align:center}
+#ok a{display:inline-flex;align-items:center;min-height:52px;padding:0 24px;border-radius:16px;background:#1f9d55;color:#fff;text-decoration:none;font-weight:700;margin-top:10px}
+</style>
+<section class="rsvp">
+ <form id="rf" novalidate>
+  <div id="rbody">
+   <h2 class="ruq">أكّد حضورك</h2>
+   <label for="rn">الاسم</label><input id="rn" autocomplete="name">
+   <label>هتشرفنا؟</label>
+   <div class="yn" id="yn"><button type="button" data-v="1" aria-pressed="true">أكيد جاي</button><button type="button" data-v="0" aria-pressed="false">للأسف مش هقدر</button></div>
+   <div id="cnt"><label>عدد الأفراد</label><div class="step"><button type="button" id="mn" aria-label="أقل">−</button><b id="num">1</b><button type="button" id="pl" aria-label="أكثر">+</button></div></div>
+   <p class="err" id="rerr"></p>
+   <button class="go">ابعت التأكيد</button>
+  </div>
+  <div id="ok"><h2 class="ruq">شكرًا ليك</h2><p id="okt"></p><a id="rwa" target="_blank" rel="noopener" href="#">ابعت الرد على واتساب</a></div>
+ </form>
+</section>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const fl=[[40,60,'#f2a7b8'],[110,30,'#fff'],[180,70,'#c9a14a'],[260,40,'#f2a7b8'],[330,75,'#fff'],[400,35,'#c9a14a'],[460,65,'#f2a7b8']];
+$('flowers').innerHTML=fl.map(([x,y,c],i)=>`<g transform="translate(${x} ${y}) rotate(${i*23})"><ellipse cx="0" cy="-12" rx="7" ry="13" fill="${c}"/><ellipse cx="0" cy="12" rx="7" ry="13" fill="${c}"/><ellipse cx="-12" cy="0" rx="13" ry="7" fill="${c}"/><ellipse cx="12" cy="0" rx="13" ry="7" fill="${c}"/><circle r="6" fill="#9c2f4a"/></g><path d="M${x} ${y+16}q10 20 ${i%2?20:-20} 30" stroke="#7a9a5a" stroke-width="3" fill="none"/>`).join('');
+const open=()=>$('env').classList.add('gone');
+$('open').addEventListener('click',open);$('envSvg').addEventListener('click',open);
+// 15 Apr 2027 20:00 Cairo (UTC+2)
+const T=Date.UTC(2027,3,15,18,0,0);
+const p=n=>String(n).padStart(2,'0');
+function tick(){let s=Math.max(0,Math.floor((T-Date.now())/1000));
+ $('cD').textContent=Math.floor(s/86400).toLocaleString('ar-EG');$('cH').textContent=(+p(Math.floor(s%86400/3600))).toLocaleString('ar-EG');
+ $('cM').textContent=Math.floor(s%3600/60).toLocaleString('ar-EG');$('cS').textContent=(s%60).toLocaleString('ar-EG')}
+tick();setInterval(tick,1000);
+const place='فندق النيل كورنيش المعادي القاهرة';
+$('map').href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(place);
+$('cal').href='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent('فرح يوسف ومريم')+'&dates=20270415T180000Z/20270415T230000Z&location='+encodeURIComponent(place);
+let yes=1,n=1;
+$('yn').addEventListener('click',e=>{const b=e.target.closest('[data-v]');if(!b)return;yes=+b.dataset.v;[...$('yn').children].forEach(x=>x.setAttribute('aria-pressed',x===b));$('cnt').style.display=yes?'':'none'});
+$('mn').addEventListener('click',()=>{n=Math.max(1,n-1);$('num').textContent=n});
+$('pl').addEventListener('click',()=>{n=Math.min(10,n+1);$('num').textContent=n});
+$('rf').addEventListener('submit',e=>{e.preventDefault();const nm=$('rn').value.trim();
+ if(nm.length<2){$('rerr').textContent='اكتب اسمك من فضلك';return}
+ const msg=yes?`${nm}: إن شاء الله حاضر، وعددنا ${n}`:`${nm}: للأسف مش هقدر أحضر، ألف مبروك`;
+ $('okt').textContent=yes?`مستنيينك يا ${nm}، وعددكم ${n}.`:`ولا يهمك يا ${nm}، دعواتك تكفينا.`;
+ $('rwa').href='https://wa.me/201005550321?text='+encodeURIComponent(msg);
+ $('rbody').style.display='none';$('ok').style.display='block'});
+}
+</script>
+</body>
+</html>
